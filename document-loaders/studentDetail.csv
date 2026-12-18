@@ -1,0 +1,21 @@
+Student_ID,Name,Age,Gender,Class,Section,Roll_Number,City,Attendance_Percentage,Mathematics,Science,English
+STU001,Aarav Sharma,14,Male,9,A,1,Patna,94,88,91,85
+STU002,Ananya Verma,14,Female,9,A,2,Gaya,97,95,93,92
+STU003,Rohan Kumar,15,Male,9,A,3,Muzaffarpur,89,76,82,79
+STU004,Priya Singh,14,Female,9,A,4,Patna,96,91,89,94
+STU005,Aditya Gupta,15,Male,9,B,5,Bhagalpur,85,72,78,74
+STU006,Ishita Roy,14,Female,9,B,6,Darbhanga,98,97,96,95
+STU007,Kabir Mishra,15,Male,9,B,7,Purnia,91,84,80,86
+STU008,Meera Das,14,Female,9,B,8,Patna,92,89,90,93
+STU009,Vivaan Jha,15,Male,10,A,9,Sitamarhi,87,81,84,77
+STU010,Saanvi Thakur,15,Female,10,A,10,Munger,99,96,94,98
+STU011,Arjun Prasad,16,Male,10,A,11,Begusarai,90,79,83,81
+STU012,Diya Sinha,15,Female,10,A,12,Nalanda,95,92,90,96
+STU013,Reyansh Ali,16,Male,10,B,13,Kishanganj,82,68,74,71
+STU014,Aadhya Choudhary,15,Female,10,B,14,Samastipur,93,87,92,90
+STU015,Krishna Yadav,16,Male,10,B,15,Buxar,88,75,79,82
+STU016,Myra Kapoor,15,Female,10,B,16,Patna,96,94,97,93
+STU017,Atharv Singh,14,Male,9,A,17,Ara,86,73,77,80
+STU018,Navya Kumari,14,Female,9,A,18,Jamui,98,90,95,97
+STU019,Dhruv Raj,16,Male,10,A,19,Lakhisarai,84,70,76,73
+STU020,Sara Khan,15,Female,10,B,20,Motihari,97,93,91,96
